@@ -3,7 +3,7 @@ name: Update Pluto Playlists
 
 on:
   schedule:
-    - cron: "17 */6 * * *"
+    - cron: "17 */3 * * *"
   workflow_dispatch:
 
 # Prevent multiple runs from trying to update main at the same time.
