@@ -12,7 +12,6 @@ concurrency:
 
 permissions:
   contents: write
-  actions: write
 
 jobs:
   build:
@@ -91,9 +90,3 @@ jobs:
 
           # Push the updated main branch.
           git push origin HEAD:main
-
-      - name: Keepalive Workflow
-        uses: gautamkrishnar/keepalive-workflow@v2
-        with:
-          gh_token: ${{ secrets.PAT_TOKEN }}
-
